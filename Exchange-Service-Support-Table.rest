@@ -1,0 +1,42 @@
+====  ================  ===================  ===============  ============
+  ID  Name              get_current_price    get_orderbook    make_order
+====  ================  ===================  ===============  ============
+  92  BTC38             x
+  62  BTCChina          x
+  25  BTER              x
+ 120  BitFinex          x                    x                x
+ 111  BitFlyer          x                    x
+ 131  BitX              x                    x
+  94  BitcoinIndonesia  x
+ 101  Bitso             x
+   1  Bitstamp                                                x
+  66  Bittrex                                x                x
+  91  BleuTrade         x
+  64  Cex.io            x                    x                x
+  11  Chain.So
+ 105  CoinOne           x
+ 102  CryptoBG          x
+ 115  CryptoDao         x                    x
+   8  Cryptonator       x
+  82  Cryptopia         x                    x                x
+  55  EtherChain        x
+  59  GDAX              x                    x                x
+  63  Gemini                                 x
+ 109  HitBTC            x                    x                x
+  67  Huobi             x
+ 132  ItBit
+  93  Kraken            x
+ 106  Liqui             x                    x
+ 110  LiveCoin          x
+  89  NovaExchange      x                    x                x
+  60  OKcoin            x
+  65  Poloniex          x                                     x
+  95  UseCryptos        x
+ 116  ViaBTC            x
+  70  Vircurex          x
+   7  Wex               x                    x                x
+   9  Winkdex           x
+  77  YoBit             x
+  78  Yunbi             x
+  90  xBTCe             x
+====  ================  ===================  ===============  ============
