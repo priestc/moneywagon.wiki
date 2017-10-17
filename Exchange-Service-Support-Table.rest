@@ -40,3 +40,8 @@
   78  Yunbi             x
   90  xBTCe             x
 ====  ================  ===================  ===============  ============  ======================  =====================  ===================
+
+To generate this table, run the following code:
+
+>>> from moneywagon.doc_generation import make_exchange_support_table
+>>> make_exchange_support_table()
