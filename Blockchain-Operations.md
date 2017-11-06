@@ -1,5 +1,3 @@
-# Blockchain Operations
-
 ## address-balance [crypto] [address]
 
 Gets the amount of currency currently assiciated with a cryptocurrency address.
