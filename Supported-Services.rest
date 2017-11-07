@@ -1,0 +1,115 @@
+====  ======================  ===========================================================================================  ======================================================
+  ID  Name                    URL                                                                                          Supported Currencies
+====  ======================  ===========================================================================================  ======================================================
+   1  Bitstamp                https://www.bitstamp.net/api/                                                                btc
+   2  BlockCypher             http://dev.blockcypher.com/                                                                  btc, ltc, doge
+   3  BlockSeer               https://www.blockseer.com/about                                                              btc
+   4  SmartBitAU              https://www.smartbit.com.au/api                                                              btc
+   7  Wex                     https://wex.nz/api/documentation
+   8  Cryptonator             https://www.cryptonator.com/api
+   9  Winkdex                 http://docs.winkdex.com/                                                                     btc
+  11  ChainSo                 https://chain.so/api                                                                         doge, btc, ltc
+  12  CoinPrism               http://docs.coinprism.apiary.io/                                                             btc
+  13  BitEasy                 https://support.biteasy.com/kb                                                               btc
+  14  BlockChainInfo          https://blockchain.info/api                                                                  btc
+  18  DogeChainInfo           https://dogechain.info/api/blockchain_api                                                    doge
+  22  NXTPortal               https://nxtportal.org/                                                                       nxt
+  23  CryptoID                https://chainz.cryptoid.info/api.dws
+  24  CryptapUS               https://cryptap.us/                                                                          nmc, wds, ber, scn, sc0, wdc, nvc, cas, xmy
+  25  BTER                    https://bter.com/api
+  28  BitpayInsight           https://insight.bitpay.com/api                                                               btc
+  30  MYRCryptap              http://insight-myr.cryptap.us/api                                                            xmy
+  31  BirdOnWheels            https://birdonwheels5.no-ip.org:3000/api                                                     xmy
+  33  ReddcoinCom             https://live.reddcoin.com/api                                                                rdd
+  35  CoinTape                http://api.cointape.com/api                                                                  btc
+  36  BitGo                   https://www.bitgo.com/api/                                                                   btc
+  37  Blockonomics            https://www.blockonomics.co/views/api.html                                                   btc
+  38  BlockExplorerCom        https://blockexplorer.com/api                                                                btc
+  40  BitcoinFees21           https://bitcoinfees.21.co/api                                                                btc
+  41  ChainRadar              http://chainradar.com/api                                                                    aeon, bbr, bcn, btc, dsh, fcn, mcn, qcn, duck, mro, rd
+  42  Mintr                   https://www.peercointalk.org/index.php?topic=3998.0                                          ppc, emc
+  43  HolyTransaction         https://dash.holytransaction.com/info
+  44  UNOCryptap              http://insight-uno.cryptap.us/api                                                            uno
+  45  RICCryptap              http://insight-ric.cryptap.us/api                                                            ric
+  46  ProHashing
+  47  SiampmDashInsight       http://insight.dash.siampm.com/api                                                           dash
+  48  BlockExperts
+  49  MultiCoins                                                                                                           ppc
+  52  CoinDaddy1
+  53  CoinDaddy2
+  54  CounterPartyChain       https://counterpartychain.io/api
+  55  EtherChain              https://etherchain.org/documentation/api/
+  57  VTConline                                                                                                            vtc
+  58  Etherscan                                                                                                            eth
+  59  GDAX                    https://docs.gdax.com/                                                                       btc, ltc, eth
+  60  OKcoin                  https://www.okcoin.cn/rest_getStarted.html                                                   btc, ltc
+  62  BTCChina                https://www.btcc.com/apidocs/spot-exchange-market-data-rest-api#ticker
+  63  Gemini                  https://docs.gemini.com/rest-api/
+  64  CexIO                   https://cex.io/rest-api
+  65  Poloniex                https://poloniex.com/support/api/
+  66  Bittrex                 https://bittrex.com/home/api
+  67  Huobi                   https://github.com/huobiapi/API_Docs_en/wiki
+  68  FeathercoinCom2                                                                                                      ftc
+  69  ChainTips               https://fsight.chain.tips/api                                                                ftc
+  70  Vircurex                https://vircurex.com/welcome/api
+  72  MasterNodeIO            https://blockchain.masternode.io/api                                                         dash
+  73  DashOrgInsight          http://insight.dash.org/api                                                                  dash
+  74  LocalBitcoinsChain      https://localbitcoinschain.com/api                                                           btc
+  75  ETCchain
+  76  Bchain
+  77  YoBit                   https://www.yobit.net/en/api/
+  78  Yunbi                   https://yunbi.com/swagger
+  79  PressTab
+  80  MyNXT
+  81  ZChain
+  82  Cryptopia               https://www.cryptopia.co.nz/Forum/Thread/255
+  83  BeavercoinBlockchain    http://blockchain.beavercoin.org/api                                                         bvc
+  84  CryptoChat
+  85  LemoncoinOfficial
+  86  GeertcoinExplorer
+  87  UnlimitedCoinOfficial                                                                                                ulm
+  88  MarscoinOfficial        http://explore.marscoin.org/api                                                              mars
+  89  NovaExchange            https://novaexchange.com/remote/faq/
+  90  xBTCe                   https://www.xbtce.com/tradeapi
+  91  BleuTrade               https://bleutrade.com/help/API
+  92  BTC38                   http://www.btc38.com/help/document/2581.html
+  93  Kraken
+  94  BitcoinIndonesia        https://blog.bitcoin.co.id/wp-content/uploads/2014/03/API-Documentation-Bitcoin.co_.id_.pdf
+  95  UseCryptos
+  97  TRCPress                                                                                                             trc
+  98  VergeCurrencyInfo                                                                                                    xvg
+  99  FujiInsght              http://explorer.fujicoin.org/api                                                             fjc
+ 100  WebBTC                                                                                                               btc, nmc
+ 101  Bitso
+ 102  CryptoBG
+ 103  PesetacoinInfo
+ 104  VChainInfo                                                                                                           xvc
+ 105  CoinOne
+ 106  Liqui
+ 107  PresetacoinInsight      http://live.pesetacoin.info/api                                                              ptc
+ 108  MercerWeiss             https://insight.mercerweiss.com/api                                                          zec
+ 109  HitBTC                  https://hitbtc.com/api
+ 110  LiveCoin                https://www.livecoin.net/api/public
+ 111  BitFlyer                https://bitflyer.jp/API?top_link&footer
+ 112  NoLimitCoinIquidus                                                                                                   nlc2
+ 113  CloakCoinIquidus                                                                                                     cloak
+ 114  MergeCoinInsight        http://www.mergechain.com:3000/api                                                           mgc
+ 115  CryptoDao               https://cryptodao.com/doc/api
+ 116  ViaBTC
+ 117  ParticlInsight          https://explorer.particl.io/api                                                              part
+ 118  BlockDozer              http://blockdozer.com/api                                                                    bch
+ 119  LeoCoinInsight          https://insight.leocoin.org/api                                                              leo
+ 120  BitFinex                https://bitfinex.readme.io/v2/reference
+ 121  UnifyIquidus                                                                                                         unify
+ 122  Groestlsight            http://groestlsight.groestlcoin.org/api                                                      grs
+ 124  BitcoinComCashExplorer  https://cashexplorer.bitcoin.com/api                                                         bch
+ 125  BlockExplorerCash       https://bitcoincash.blockexplorer.com/api                                                    bch
+ 126  ZCLexplorer             http://zclexplorer.org/api                                                                   zcl
+ 127  Litecore                https://insight.litecore.io/api                                                              ltc
+ 128  TrezorBCH               https://bch-bitcore2.trezor.io/api                                                           bch
+ 129  BitpayInsightBCH        https://bch-insight.bitpay.com/api                                                           bch
+ 130  EthPlorer
+ 131  BitX                    https://www.luno.com/en/api
+ 132  ItBit
+ 133  KuCoin
+====  ======================  ===========================================================================================  ======================================================
