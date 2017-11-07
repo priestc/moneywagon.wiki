@@ -22,10 +22,6 @@ the passed in date and the genesis date of the currency, then dividing that amou
 by the block interval. Because block are never found exactly every block interval,
 the result of this calculation will be approximate.
 
-# Advanced
-
-
-
 ## Network Replay
 
 This utility is used to mirror transactions from one network to another. Usage:
